@@ -1,5 +1,9 @@
 ## All Universal-Core Text functions are listed here.
 
+## Clear the TextBuffer.
+```cpp
+void Gui::clearTextBufs(void);
+```
 ## Draw a string.
 ```cpp
 /*
